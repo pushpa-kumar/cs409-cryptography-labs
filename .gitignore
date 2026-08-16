@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# JetBrains
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Redundant submission archives (content already present unzipped in submission/)
+01-one-time-pad/23b0983.zip
+02-block-ciphers/23b0983.zip
+03-macs-hashing/23b0983.zip
+04-public-key-crypto/23b0983.zip
+
+# Secrets recovered/used while solving challenges — kept local only
+02-block-ciphers/q1-openssl-decrypt/flag.txt
+04-public-key-crypto/1-rsa-oaep/priv.pem
